@@ -1,4 +1,3 @@
-/*
 import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_stripe/flutter_stripe.dart';
@@ -45,7 +44,7 @@ class PaymentController extends GetxController {
       options: Options(
         headers: {
           'Authorization':
-              'Bearer ',
+              'Bearer sk_test_51Sqdq4Rd5fx95tKZdnmgyDFCtRJtvs7G0IDdMMc2pGwSSso1muFONhm2NguBfLlTz0N2lRpk5eGBP5RmcSInFxBM00wibifpVq',
           'Content-Type': 'application/x-www-form-urlencoded',
         },
       ),
@@ -53,4 +52,3 @@ class PaymentController extends GetxController {
     return response.data;
   }
 }
-*/
