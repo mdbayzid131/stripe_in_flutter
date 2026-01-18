@@ -44,7 +44,7 @@ class PaymentController extends GetxController {
       options: Options(
         headers: {
           'Authorization':
-              'Bearer sk_test_51Sqdq4Rd5fx95tKZdnmgyDFCtRJtvs7G0IDdMMc2pGwSSso1muFONhm2NguBfLlTz0N2lRpk5eGBP5RmcSInFxBM00wibifpVq',
+              'Bearer ',
           'Content-Type': 'application/x-www-form-urlencoded',
         },
       ),

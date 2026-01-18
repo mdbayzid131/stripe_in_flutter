@@ -6,7 +6,7 @@ import 'screens/payment_screen.dart';
 import 'package:flutter_stripe/flutter_stripe.dart';
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  Stripe.publishableKey = "pk_test_51Sqdq4Rd5fx95tKZ6OJ3wouCQ7Sylhj0wVyboj0yA6fzZbH6qSnnNfpOSfy9aHDqp80QExOppENIqdVm1ZU4tk7500k40mmMJe";
+  Stripe.publishableKey = "";
  // Stripe.merchantIdentifier = "merchant.com.yourapp"; // For Apple Pay
   runApp(MyApp());
 }
